@@ -10,7 +10,6 @@ The previous Neural Odyssey research-to-cinema work is preserved as a legacy cap
 ## Mandatory startup sequence
 1. Read README.md, docs/README.md, docs/SOURCE-MAP.md and docs/GOVERNANCE.md.
 2. Read docs/18-incident-learning/README.md, DOMAIN-CHARTER.md, CONOPS.md and INVESTIGATION-PROCESS.md.
-2. Read docs/18-incident-learning/README.md, DOMAIN-CHARTER.md, CONOPS.md and INVESTIGATION-PROCESS.md.
 3. Read docs/END-TO-END-LIFECYCLE.md and docs/00-charter/PROGRAM-OPERATING-MODEL.md as legacy engineering context where applicable.
 4. Inspect the active branch, current tree, relevant source, tests, schemas, ADRs and latest CI.
 5. Write a bounded task brief: owner, objective, non-goals, affected paths, acceptance checks and risks.
