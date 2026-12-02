@@ -1,4 +1,6 @@
-# HAA-D-3 End-to-End Lifecycle
+# Legacy HAA-D-3 End-to-End Lifecycle
+
+> **HISTORICAL:** this lifecycle describes the prior research-to-cinema pipeline. The current accident/incident investigation lifecycle is defined in [Investigation Process](18-incident-learning/INVESTIGATION-PROCESS.md) and [CONOPS](18-incident-learning/CONOPS.md).
 
 **Canonical operating specification · Version 0.2.0**
 
