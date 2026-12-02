@@ -1,4 +1,6 @@
-# WBS & Roadmap — Planning Baseline
+# Legacy WBS & Roadmap — Neural Odyssey
+
+> **HISTORICAL:** this work breakdown structure belongs to the previous neural research and creative-production scope. The current target roadmap is [HAA-D-3 Accident and Incident Learning](../18-incident-learning/ROADMAP.md).
 
 ## Work Breakdown Structure
 0 HAA-D-3 The Neural Odyssey
