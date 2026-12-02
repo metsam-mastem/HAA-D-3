@@ -17,6 +17,10 @@ from pathlib import Path
 
 import bpy
 
+_ADAPTER_DIR = Path(__file__).resolve().parent
+if str(_ADAPTER_DIR) not in sys.path:
+    sys.path.insert(0, str(_ADAPTER_DIR))
+
 from engine_compat import eevee_engine_for_version
 
 
@@ -27,11 +31,6 @@ def parse_args():
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--overwrite", action="store_true", help="replace existing HAA-D-3 outputs in the output directory")
     return parser.parse_args(argv)
-
-
-def eevee_engine_for_version(version):
-    """Return the Eevee engine identifier available in Blender 4.x."""
-    return "BLENDER_EEVEE_NEXT" if tuple(version) >= (4, 2, 0) else "BLENDER_EEVEE"
 
 
 def interpolate(keyframes, timestamp):
