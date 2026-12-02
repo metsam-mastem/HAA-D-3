@@ -199,8 +199,18 @@ class EndToEndProductionTests(unittest.TestCase):
         module = importlib.util.module_from_spec(spec)
         with patch.dict(sys.modules, {"bpy": SimpleNamespace()}):
             spec.loader.exec_module(module)
-        self.assertEqual(module.eevee_engine_for_version((4, 0, 0)), "BLENDER_EEVEE")
-        self.assertEqual(module.eevee_engine_for_version((4, 2, 0)), "BLENDER_EEVEE_NEXT")
+        self.assertEqual(
+            module.eevee_engine_for_version((4, 0, 0), ("BLENDER_EEVEE",)),
+            "BLENDER_EEVEE",
+        )
+        self.assertEqual(
+            module.eevee_engine_for_version((4, 2, 0), ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE")),
+            "BLENDER_EEVEE_NEXT",
+        )
+        self.assertEqual(
+            module.eevee_engine_for_version((5, 0, 1), ("BLENDER_EEVEE", "BLENDER_WORKBENCH", "CYCLES")),
+            "BLENDER_EEVEE",
+        )
 
 
     def test_blender_preflight_rejects_invalid_animation_before_scene_mutation(self):
