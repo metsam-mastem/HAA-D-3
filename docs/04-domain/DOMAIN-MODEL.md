@@ -1,4 +1,6 @@
-# Domain Model
+# Legacy Domain Model — Research-to-Cinema
+
+> **HISTORICAL:** this model describes the prior Neural Odyssey work. The current accident/incident domain model is [here](../18-incident-learning/DOMAIN-MODEL.md).
 
 **Status:** Draft 0.1 — conceptual, not a complete database schema.
 
