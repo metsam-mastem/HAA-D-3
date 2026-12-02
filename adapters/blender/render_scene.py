@@ -17,6 +17,8 @@ from pathlib import Path
 
 import bpy
 
+from engine_compat import eevee_engine_for_version
+
 
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -214,7 +216,9 @@ def build_scene(spec, output_dir, *, overwrite=False):
     ]
     render_fps = float(fps)
     render_fps_base = round(render_fps) / render_fps
-    render_engine = eevee_engine_for_version(bpy.app.version)
+    engine_property = scene.render.bl_rna.properties["engine"]
+    available_engines = [item.identifier for item in engine_property.enum_items]
+    render_engine = eevee_engine_for_version(bpy.app.version, available_engines)
     render_resolution = (1920, 1080)
     frame_start = 1
     frame_end = max(1, round(float(duration) * render_fps) + 1)
