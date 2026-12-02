@@ -10,6 +10,7 @@ The previous Neural Odyssey research-to-cinema work is preserved as a legacy cap
 ## Mandatory startup sequence
 1. Read README.md, docs/README.md, docs/SOURCE-MAP.md and docs/GOVERNANCE.md.
 2. Read docs/18-incident-learning/README.md, DOMAIN-CHARTER.md, CONOPS.md and INVESTIGATION-PROCESS.md.
+2. Read docs/18-incident-learning/README.md, DOMAIN-CHARTER.md, CONOPS.md and INVESTIGATION-PROCESS.md.
 3. Read docs/END-TO-END-LIFECYCLE.md and docs/00-charter/PROGRAM-OPERATING-MODEL.md as legacy engineering context where applicable.
 4. Inspect the active branch, current tree, relevant source, tests, schemas, ADRs and latest CI.
 5. Write a bounded task brief: owner, objective, non-goals, affected paths, acceptance checks and risks.
@@ -32,6 +33,14 @@ Preserve user work, provenance, original references and historical handoffs. No 
 
 ## Architecture boundaries
 Core domain modules must not import provider SDKs, cloud services, GUI frameworks, renderer SDKs or OS-specific APIs. Adapters depend on public core contracts; core never depends on adapters. Prefer open formats, CPU-first/offline paths and modular monolith architecture until measured requirements justify services.
+
+## Incident-learning safeguards
+- Preserve evidence and chain-of-custody metadata.
+- Separate OBSERVED, REPORTED, MODEL_OUTPUT, HYPOTHESIS, INTERPRETATION and FINDING.
+- Never infer legal fault or liability.
+- Do not expose protected or personal data without documented authority.
+- Real cases require qualified domain review and jurisdiction-specific legal/regulatory controls.
+- Synthetic examples must be labelled and must never be confused with real occurrence evidence.
 
 ## Incident-learning safeguards
 - Preserve evidence and chain-of-custody metadata.
