@@ -60,3 +60,23 @@ IDs are stable and never reused. This grammar is proposed; it requires registry 
 ## Required provenance fields
 
 Every evidence-derived record includes source ID, collection method, collector, collection time, source time, integrity metadata, custody/access history, classification, transformation history and epistemic status. Missing values must be explicitly null/unknown rather than guessed.
+
+
+## Cross-system semantic alignment
+
+For SAEQE federation, the following conceptual terms may be used as readable labels while HAA-D-3 retains its own stable identifiers:
+
+| SAEQE term | HAA-D-3 interpretation |
+|---|---|
+| MANBA / Source | Origin of a report, record, measurement or artefact |
+| QATRE / Drop | Atomic evidence item or bounded knowledge record |
+| NAKH / Thread | One typed relation between evidence, event, hazard or finding |
+| RISMAN / Threadline | Persistent continuity link across case updates and reviews |
+| KOLAF / Skein | Versioned evidence bundle or case evidence collection |
+| ZANJIREH / Chain | Ordered event, custody or causal-evidence sequence |
+| MADAR / Circuit | Bounded investigation workflow or analytical subgraph |
+| JARYAN / Flow | Workflow orchestration across investigation states |
+| SHEED / Light | Evidence-linked visualisation and explanation |
+| SAEQE / Lightning | Federated continuity, memory and retrieval platform identity |
+
+These are interoperability labels, not replacements for HAA-D-3 identifiers or case authority. A `HAA-D-3-EVD-000001` record remains the canonical evidence ID even if a presentation labels it a QATRE.
