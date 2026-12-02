@@ -167,3 +167,11 @@ Date; version; author; affected paths; reason/request/source; impact; verificati
 - Added a separately gated `manim-runtime` GitHub Actions job pinned to Manim Community 0.19.0, with system dependencies, canonical SceneSpec generation/validation, low-quality MP4 render, full decode, H.264/dimension checks, SHA-256 receipt and 14-day evidence artifact.
 - Added `phase-c/**` to push validation filters so this active delivery branch is no longer excluded from automatic push CI.
 - Updated delivery lifecycle and creative pipeline documentation. The first Manim runtime result remains pending; no PASS is claimed until CI evidence is available.
+
+
+## Domain realignment — 2026-12-02
+- Owner-directed decision recorded in ADR-0002: HAA-D-3's target domain is accident and incident learning, hazard analysis and recurrence prevention.
+- Added the domain charter, CONOPS, domain model, investigation gates, evidence/provenance policy, legacy migration plan and roadmap under docs/18-incident-learning/.
+- Existing Neural Odyssey research-to-cinema implementation is preserved as legacy; it is not claimed to implement incident investigation.
+- Aviation-specific reference baseline: ICAO Annex 13 and Doc 9756; EASA overview and Regulation (EU) No 996/2010 context. These references are not generalised to other sectors and no compliance claim is made.
+- Runtime incident-analysis capability: NOT RUN / NOT IMPLEMENTED. Domain expert validation and real-case pilot: NOT RUN.
