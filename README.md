@@ -2,8 +2,9 @@
 
 > **HAA-D-3** — an evidence-led accident and incident learning system for occurrence analysis, hazard identification, evidence integrity and recurrence prevention.
 
-**Persian identity:** اودیسهٔ هوش — از هندسهٔ ذهن تا معماری دانش  
-**Baseline:** 0.2.0 consolidated foundation on main  
+**Persian identity:** یادگیری از حادثه — از شواهد تا پیشگیری از تکرار  
+**Domain baseline:** 0.1.0 target specification  
+**Legacy implementation baseline:** 0.2.0 Neural Odyssey foundation (preserved; not incident-analysis capability)  
 **Repository:** https://github.com/metsam-mastem/HAA-D-3
 
 ## 🚦 Run the Quality Gate — start here
@@ -63,18 +64,13 @@ See [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md) 
 2. [Accident and Incident Learning domain baseline](docs/18-incident-learning/README.md)
 3. [Domain Charter](docs/18-incident-learning/DOMAIN-CHARTER.md)
 4. [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md)
-2. [Accident and Incident Learning domain baseline](docs/18-incident-learning/README.md)
-3. [Domain Charter](docs/18-incident-learning/DOMAIN-CHARTER.md)
-4. [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md)
-2. [Project governance and anti-sprawl controls](docs/GOVERNANCE.md)
-3. [Source map and ownership of every major path](docs/SOURCE-MAP.md)
-4. [End-to-end lifecycle and release gates](docs/END-TO-END-LIFECYCLE.md)
-5. [Documentation index](docs/README.md)
-6. [Contribution workflow](CONTRIBUTING.md)
+5. [Project governance and anti-sprawl controls](docs/GOVERNANCE.md)
+6. [Source map and ownership of every major path](docs/SOURCE-MAP.md)
+7. [End-to-End Lifecycle — legacy engineering context](docs/END-TO-END-LIFECYCLE.md)
+8. [Documentation index](docs/README.md)
+9. [Contribution workflow](CONTRIBUTING.md)
 
 ## Architecture: one owner per responsibility
-
-The table below describes the preserved legacy research-to-cinema implementation. The target accident/incident domain architecture is defined in `docs/18-incident-learning/` and is not yet implemented.
 
 The table below describes the preserved legacy research-to-cinema implementation. The target accident/incident domain architecture is defined in `docs/18-incident-learning/` and is not yet implemented.
 
