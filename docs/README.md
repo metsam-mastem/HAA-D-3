@@ -12,31 +12,21 @@
 - [Legacy Capability Migration](18-incident-learning/LEGACY-CAPABILITY-MIGRATION.md)
 - [Roadmap](18-incident-learning/ROADMAP.md)
 
-## Current domain baseline
-- [HAA-D-3 Accident and Incident Learning](18-incident-learning/README.md)
-- [Domain Charter](18-incident-learning/DOMAIN-CHARTER.md)
-- [Concept of Operations](18-incident-learning/CONOPS.md)
-- [Domain Model](18-incident-learning/DOMAIN-MODEL.md)
-- [Investigation Process](18-incident-learning/INVESTIGATION-PROCESS.md)
-- [Evidence and Provenance](18-incident-learning/EVIDENCE-AND-PROVENANCE.md)
-- [Legacy Capability Migration](18-incident-learning/LEGACY-CAPABILITY-MIGRATION.md)
-- [Roadmap](18-incident-learning/ROADMAP.md)
-
 ## Mandatory project control
 - [Security policy](../SECURITY.md)
-- [Project Charter](00-charter/PROJECT-CHARTER.md)
-- [Manifesto](00-charter/MANIFESTO.md)
-- [Program Operating Model](00-charter/PROGRAM-OPERATING-MODEL.md)
+- [Legacy Project Charter](00-charter/PROJECT-CHARTER.md)
+- [Legacy Manifesto](00-charter/MANIFESTO.md)
+- [Legacy Program Operating Model](00-charter/PROGRAM-OPERATING-MODEL.md)
 - [Governance and anti-sprawl rules](GOVERNANCE.md)
 - [Source Map](SOURCE-MAP.md)
-- [End-to-End Lifecycle](END-TO-END-LIFECYCLE.md)
+- [Legacy End-to-End Lifecycle](END-TO-END-LIFECYCLE.md)
 - [Conversation Requirements and Gap Audit](13-planning/CONVERSATION-REQUIREMENTS-AND-GAP-AUDIT.md)
 - [Continuity and Knowledge Ingestion Protocol](13-planning/PROJECT-CONTINUITY-AND-INGESTION-PROTOCOL.md)
 - [Document Catalog](13-planning/DOCUMENT-CATALOG.md)
 - [Status and Changelog](11-governance/STATUS-CHANGELOG.md)
 
 ## Product, architecture and legacy research domain
-- [Product Scope](02-product/PRODUCT-SCOPE.md)
+- [Legacy Product Scope](02-product/PRODUCT-SCOPE.md)
 - [Concept Architecture](03-architecture/CONCEPT-ARCHITECTURE.md)
 - [Reference Architecture](03-architecture/REFERENCE-ARCHITECTURE.md)
 - [Adapter Capability Contract](03-architecture/ADAPTER-CAPABILITY-CONTRACT.md)
