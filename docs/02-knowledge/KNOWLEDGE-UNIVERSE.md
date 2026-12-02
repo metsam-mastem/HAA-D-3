@@ -1,4 +1,6 @@
-# Knowledge Universe — Taxonomy
+# Legacy Knowledge Universe — Neural/Computational Research Taxonomy
+
+> **HISTORICAL:** this taxonomy records the previous Neural Odyssey research domain. Current accident/incident learning taxonomy is defined in [the HAA-D-3 domain model](../18-incident-learning/DOMAIN-MODEL.md).
 **Version:** 0.1 · seed, expandable
 
 ## A Mathematics
