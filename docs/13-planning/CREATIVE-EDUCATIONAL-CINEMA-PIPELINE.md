@@ -1,4 +1,6 @@
-# Creative, Educational, and Cinematic Content Pipeline
+# Legacy Creative, Educational, and Cinematic Content Pipeline
+
+> **HISTORICAL:** this pipeline belongs to the previous Neural Odyssey scope. The current domain lifecycle is [HAA-D-3 Investigation Process](../18-incident-learning/INVESTIGATION-PROCESS.md).
 
 **Project:** HAA-D-3 — The Neural Odyssey  
 **Status:** Research-backed proposal; implementation gates not yet accepted  
