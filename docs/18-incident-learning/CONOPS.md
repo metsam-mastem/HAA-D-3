@@ -44,3 +44,14 @@ Alternative states: ON_HOLD, RESTRICTED, REOPENED, WITHDRAWN. Every transition r
 - Unknown cause remains UNKNOWN.
 - Model output remains MODEL_OUTPUT until independently reviewed.
 - A recommendation is not closed because a document says it was accepted; closure requires effectiveness evidence.
+
+
+## Federated capability relationships
+
+- JARYAN may orchestrate authorised workflow transitions through a versioned task contract; it does not decide investigative findings.
+- KAAVAAK may support source discovery, especially for aviation/aerospace cases; discovery is not evidence acceptance.
+- SAEQE may provide governed continuity, memory and cross-project navigation; case evidence remains owned by HAA-D-3.
+- SHEED may render timelines, graphs and dashboards from authorised snapshots; views never replace case records.
+- EKTA may provide general engineering reference knowledge; references must be versioned and applicability-reviewed.
+
+All integrations are proposed until interface contracts, access controls, provenance and acceptance tests exist.
