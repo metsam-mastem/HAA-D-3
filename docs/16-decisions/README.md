@@ -11,3 +11,4 @@ Context, decision drivers, options considered, decision, consequences, risks, va
 ## Index
 - [ADR-0001: Portable Core and Adapter-First Architecture](ADR-0001-portable-core-adapter-first.md)
 - [ADR-0002: HAA-D-3 Accident and Incident Learning Domain Realignment](ADR-0002-incident-learning-domain-realignment.md)
+- [ADR-0002: HAA-D-3 Accident and Incident Learning Domain Realignment](ADR-0002-incident-learning-domain-realignment.md)
