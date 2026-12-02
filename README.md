@@ -63,6 +63,9 @@ See [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md) 
 2. [Accident and Incident Learning domain baseline](docs/18-incident-learning/README.md)
 3. [Domain Charter](docs/18-incident-learning/DOMAIN-CHARTER.md)
 4. [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md)
+2. [Accident and Incident Learning domain baseline](docs/18-incident-learning/README.md)
+3. [Domain Charter](docs/18-incident-learning/DOMAIN-CHARTER.md)
+4. [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md)
 2. [Project governance and anti-sprawl controls](docs/GOVERNANCE.md)
 3. [Source map and ownership of every major path](docs/SOURCE-MAP.md)
 4. [End-to-end lifecycle and release gates](docs/END-TO-END-LIFECYCLE.md)
@@ -70,6 +73,8 @@ See [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md) 
 6. [Contribution workflow](CONTRIBUTING.md)
 
 ## Architecture: one owner per responsibility
+
+The table below describes the preserved legacy research-to-cinema implementation. The target accident/incident domain architecture is defined in `docs/18-incident-learning/` and is not yet implemented.
 
 The table below describes the preserved legacy research-to-cinema implementation. The target accident/incident domain architecture is defined in `docs/18-incident-learning/` and is not yet implemented.
 
