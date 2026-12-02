@@ -167,3 +167,13 @@ Date; version; author; affected paths; reason/request/source; impact; verificati
 - Added a separately gated `manim-runtime` GitHub Actions job pinned to Manim Community 0.19.0, with system dependencies, canonical SceneSpec generation/validation, low-quality MP4 render, full decode, H.264/dimension checks, SHA-256 receipt and 14-day evidence artifact.
 - Added `phase-c/**` to push validation filters so this active delivery branch is no longer excluded from automatic push CI.
 - Updated delivery lifecycle and creative pipeline documentation. The first Manim runtime result remains pending; no PASS is claimed until CI evidence is available.
+
+
+## Multi-agent GitHub coordination and API safety — 2026-12-02
+- Added [Multi-Agent GitHub Coordination and Rate-Safety Policy](../13-planning/MULTI-AGENT-GITHUB-COORDINATION-AND-RATE-SAFETY.md) on an isolated refresh branch because the earlier November draft had diverged substantially from current main.
+- The policy defines single-writer/path ownership, branch isolation, sparse serial API usage, conservative mutation pacing, rate-limit backoff, optimistic concurrency and secret handling.
+- This is a proposed operating policy, not proof that all sibling repositories have adopted it. No credential changes or force-pushes were performed.
+
+## Reconcile E2E requirement status — 2026-12-02
+- The recorded Quality Gate run [42465296924](https://github.com/metsam-mastem/HAA-D-3/actions/runs/42465296924) is evidence of a software-level vertical slice: simulation, SceneSpec, SVG frames, MIDI cue and ZIP package.
+- CR-03/P3 remains **PARTIAL**: software proof exists; finished media, human scientific/creative/accessibility review and rights clearance remain NOT RUN unless separately evidenced.
