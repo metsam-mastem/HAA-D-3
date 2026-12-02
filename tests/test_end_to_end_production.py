@@ -199,8 +199,23 @@ class EndToEndProductionTests(unittest.TestCase):
         module = importlib.util.module_from_spec(spec)
         with patch.dict(sys.modules, {"bpy": SimpleNamespace()}):
             spec.loader.exec_module(module)
-        self.assertEqual(module.eevee_engine_for_version((4, 0, 0)), "BLENDER_EEVEE")
-        self.assertEqual(module.eevee_engine_for_version((4, 2, 0)), "BLENDER_EEVEE_NEXT")
+        enum_items = SimpleNamespace(keys=lambda: ["BLENDER_EEVEE", "BLENDER_WORKBENCH", "CYCLES"])
+        render = SimpleNamespace(bl_rna=SimpleNamespace(properties={"engine": SimpleNamespace(enum_items=enum_items)}))
+        scene = SimpleNamespace(render=render)
+        self.assertEqual(module.eevee_engine_for_scene(scene), "BLENDER_EEVEE")
+
+        enum_items_next = SimpleNamespace(keys=lambda: ["BLENDER_EEVEE_NEXT", "BLENDER_WORKBENCH", "CYCLES"])
+        scene_next = SimpleNamespace(render=SimpleNamespace(
+            bl_rna=SimpleNamespace(properties={"engine": SimpleNamespace(enum_items=enum_items_next)})
+        ))
+        self.assertEqual(module.eevee_engine_for_scene(scene_next), "BLENDER_EEVEE_NEXT")
+
+        enum_items_none = SimpleNamespace(keys=lambda: ["BLENDER_WORKBENCH", "CYCLES"])
+        scene_none = SimpleNamespace(render=SimpleNamespace(
+            bl_rna=SimpleNamespace(properties={"engine": SimpleNamespace(enum_items=enum_items_none)})
+        ))
+        with self.assertRaisesRegex(RuntimeError, "No Eevee engine"):
+            module.eevee_engine_for_scene(scene_none)
 
 
     def test_blender_preflight_rejects_invalid_animation_before_scene_mutation(self):
