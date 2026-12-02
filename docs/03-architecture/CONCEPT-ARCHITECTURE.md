@@ -1,4 +1,6 @@
-# Concept Architecture
+# Legacy Concept Architecture — Neural Research-to-Cinema
+
+> **HISTORICAL:** this architecture describes the previous neural research and creative-production concept. Current domain architecture is defined in [HAA-D-3 Incident Learning](../18-incident-learning/README.md).
 **Status:** candidate, not implementation truth.
 
 ## Stance

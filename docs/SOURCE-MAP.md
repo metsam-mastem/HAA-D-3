@@ -9,8 +9,8 @@
 | Project entry and identity | README.md | Only root project overview |
 | Agent/contributor rules | AGENTS.md | Mandatory; no local competing copies |
 | Contribution workflow | CONTRIBUTING.md | Branch, review and test rules |
-| Charter and manifesto | docs/00-charter/ | Mission, boundaries, principles |
-| Product/architecture/domain | docs/02-product/, docs/03-architecture/, docs/04-domain/ | Product scope and stable design |
+| Charter and manifesto | docs/00-charter/ | Current incident-learning charter under docs/18-incident-learning/; prior Neural Odyssey charter retained as legacy |
+| Product/architecture/domain | docs/02-product/, docs/03-architecture/, docs/04-domain/, docs/18-incident-learning/ | Current accident/incident domain model and investigation process; legacy research-to-cinema domain retained for provenance |
 | Research/knowledge | docs/02-knowledge/, docs/06-research/, research/ | Source-backed inquiry and findings |
 | Data/provenance/contracts | docs/07-data/, schemas/ | Lineage and machine-readable contracts |
 | Python runtime | src/haa_d3/ | Single canonical package, schema validation, simulation, render and release tools |
@@ -22,7 +22,7 @@
 | Browser demonstration | demo/neural-odyssey/ | Self-contained illustrative web demo |
 | Generated outputs | artifacts/, releases/ | Outputs are not source of truth |
 | Automation | .github/workflows/quality.yml | Single quality workflow |
-| Architecture decisions | docs/16-decisions/ | ADRs are durable decision records |
+| Architecture decisions | docs/16-decisions/ | ADRs are durable decision records; ADR-0002 establishes the incident-learning domain |
 
 ## Runtime source tree
 

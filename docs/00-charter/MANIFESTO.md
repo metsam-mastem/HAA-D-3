@@ -1,4 +1,6 @@
-# Manifesto — HAA-D-3 / The Neural Odyssey
+# Legacy Manifesto — HAA-D-3 / The Neural Odyssey
+
+> **HISTORICAL:** this manifesto governs the former Neural Odyssey research-to-cinema concept. The current mission and principles are defined in [the incident-learning domain charter](../18-incident-learning/DOMAIN-CHARTER.md) and [ADR-0002](../16-decisions/ADR-0002-incident-learning-domain-realignment.md).
 
 **مهندسی هنر، هنر مهندسی**  
 **Version:** 0.2.0 · **Status:** Governing principles

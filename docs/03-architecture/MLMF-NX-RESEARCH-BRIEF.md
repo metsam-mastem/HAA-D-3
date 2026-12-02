@@ -1,4 +1,6 @@
-# MLMF-NX — Core Neural Architecture Research Brief
+# Legacy Research Brief — MLMF-NX Neural Architecture
+
+> **HISTORICAL RESEARCH HYPOTHESIS:** retained for provenance and possible later reuse. It is not the current HAA-D-3 product mission and does not define an accident/incident investigation capability.
 
 **Project:** HAA-D-3 / The Neural Odyssey  
 **Working label:** MLMF-NX (user-originated research label)  

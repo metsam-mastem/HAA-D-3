@@ -1,4 +1,6 @@
-# Creative Direction Bible — The Neural Odyssey
+# Legacy Creative Direction Bible — The Neural Odyssey
+
+> **HISTORICAL CREATIVE SCOPE:** preserved as a separate legacy production track; it does not govern the current accident/incident learning product.
 
 ## Identity
 Core feeling: awe through precision. Genre language: scientific epic, minimal cyberpunk and abstract engineering cinema. Tone: serious, restrained, deep, monumental and curious. Avoid generic neon overload, random HUD decoration, pseudo-scientific labels and particle clutter.
