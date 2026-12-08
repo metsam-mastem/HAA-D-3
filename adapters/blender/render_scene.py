@@ -27,9 +27,16 @@ def parse_args():
     return parser.parse_args(argv)
 
 
-def eevee_engine_for_version(version):
-    """Return the Eevee engine identifier available in Blender 4.x."""
-    return "BLENDER_EEVEE_NEXT" if tuple(version) >= (4, 2, 0) else "BLENDER_EEVEE"
+def eevee_engine_for_scene(scene):
+    """Select an Eevee engine actually exposed by this Blender build."""
+    available = set(scene.render.bl_rna.properties["engine"].enum_items.keys())
+    for candidate in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE"):
+        if candidate in available:
+            return candidate
+    raise RuntimeError(
+        "No Eevee engine is available in this Blender build; "
+        f"available engines: {sorted(available)}"
+    )
 
 
 def interpolate(keyframes, timestamp):
@@ -214,7 +221,7 @@ def build_scene(spec, output_dir, *, overwrite=False):
     ]
     render_fps = float(fps)
     render_fps_base = round(render_fps) / render_fps
-    render_engine = eevee_engine_for_version(bpy.app.version)
+    render_engine = eevee_engine_for_scene(scene)
     render_resolution = (1920, 1080)
     frame_start = 1
     frame_end = max(1, round(float(duration) * render_fps) + 1)
