@@ -1,4 +1,6 @@
-# Product Scope and Product Boundaries
+# Legacy Product Scope — Neural Odyssey Research-to-Cinema
+
+> **SUPERSEDED FOR CURRENT PRODUCT DIRECTION:** retained as historical scope. The current HAA-D-3 product boundary is defined in [the incident-learning charter](../18-incident-learning/DOMAIN-CHARTER.md) and [ADR-0002](../16-decisions/ADR-0002-incident-learning-domain-realignment.md).
 
 **Status:** Draft 0.1
 

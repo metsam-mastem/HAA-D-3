@@ -1,4 +1,6 @@
-# Project Charter — HAA-D-3 / The Neural Odyssey
+# Legacy Project Charter — HAA-D-3 / The Neural Odyssey
+
+> **SUPERSEDED FOR CURRENT PRODUCT DIRECTION:** retain this charter as the historical record of the Neural Odyssey research-to-cinema scope. The current target mission is defined by [ADR-0002](../16-decisions/ADR-0002-incident-learning-domain-realignment.md) and [the HAA-D-3 Accident and Incident Learning Charter](../18-incident-learning/DOMAIN-CHARTER.md).
 **ID:** HAA-D-3-CH-001 · **Version:** 0.1.0 · **Status:** Draft baseline
 
 ## Purpose

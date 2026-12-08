@@ -1,9 +1,10 @@
-# HAA-D-3 — The Neural Odyssey
+# HAA-D-3 — Accident & Incident Learning System
 
-> **مهندسی هنر، هنر مهندسی** — an evidence-led system that transforms interdisciplinary research and mathematical models into reproducible explanations and cinematic experiences.
+> **HAA-D-3** — an evidence-led accident and incident learning system for occurrence analysis, hazard identification, evidence integrity and recurrence prevention.
 
-**Persian identity:** اودیسهٔ هوش — از هندسهٔ ذهن تا معماری دانش  
-**Baseline:** 0.2.0 consolidated foundation on main  
+**Persian identity:** یادگیری از حادثه — از شواهد تا پیشگیری از تکرار  
+**Domain baseline:** 0.1.0 target specification  
+**Legacy implementation baseline:** 0.2.0 Neural Odyssey foundation (preserved; not incident-analysis capability)  
 **Repository:** https://github.com/metsam-mastem/HAA-D-3
 
 ## 🚦 Run the Quality Gate — start here
@@ -28,36 +29,50 @@ Useful links: [All workflow runs](https://github.com/metsam-mastem/HAA-D-3/actio
 </details>
 
 ## Mission
-HAA-D-3 connects research, mathematics, computational engineering, knowledge representation, scientific visualization, animation, cinematography and original sound design in one governed production lifecycle. It is not a pile of disconnected tools, demos or agent-specific projects: every capability must contribute to a traceable path from a question to a validated and reviewable output.
+HAA-D-3 transforms reliable occurrence information into traceable understanding of what happened, why it happened, which hazards and system conditions contributed, and what actions can reduce recurrence.
 
-The project does not claim a validated novel neural architecture, biological brain simulation, measured performance advantage or universal model of intelligence.
+The current target domain is accident and incident investigation, causal/contributing-factor analysis, hazard learning and corrective-action follow-up. HAA-D-3 is an analytical and learning-support system, not an investigation authority, regulator, court or emergency response service. It does not assign legal blame or liability.
 
-## The single project spine
+**Domain baseline:** [HAA-D-3 Accident and Incident Learning](docs/18-incident-learning/README.md).  
+**Decision:** [ADR-0002 — Domain Realignment](docs/16-decisions/ADR-0002-incident-learning-domain-realignment.md).
+
+### Preserved legacy capability set
+The existing Neural Odyssey research-to-cinema work, numerical prototypes, graph renderer, media adapters and creative assets are retained as a legacy capability set. They are not represented as an implemented accident investigation system. Their reuse is controlled by the [Legacy Capability Migration Plan](docs/18-incident-learning/LEGACY-CAPABILITY-MIGRATION.md).
+
+The repository slug remains HAA-D-3. No acronym expansion is inferred. HAD3 is a candidate alias only; no separate repository has been verified.
+
+## The single incident-learning spine
 ~~~text
-QUESTION
-  → SOURCE & CLAIM LEDGER
-  → FORMAL MODEL
-  → REPRODUCIBLE EXPERIMENT
-  → INDEPENDENT VALIDATION
-  → VERSIONED SCENE SPECIFICATION
-  → STORYBOARD & SHOT PLAN
-  → RENDER / SOUND / EDIT
-  → SCIENTIFIC + CREATIVE + RIGHTS QC
-  → RELEASE PACKAGE
-  → RETROSPECTIVE & NEXT QUESTION
+OCCURRENCE INTAKE
+  → JURISDICTION & TRIAGE
+  → EVIDENCE PRESERVATION
+  → FACT DEVELOPMENT
+  → EVENT TIMELINE
+  → HAZARD & BARRIER ANALYSIS
+  → CAUSAL / CONTRIBUTING-FACTOR ANALYSIS
+  → INDEPENDENT TECHNICAL REVIEW
+  → FINDINGS & SAFETY RECOMMENDATIONS
+  → CORRECTIVE ACTIONS
+  → EFFECTIVENESS REVIEW
+  → LESSONS & CONTROLLED REPORT
 ~~~
 
-See [End-to-End Lifecycle](docs/END-TO-END-LIFECYCLE.md) for gates, required records, evidence, failure handling and release criteria.
+See [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md) for gates, acceptance criteria and failure handling.
 
 ## Start here — mandatory reading order
 1. [Repository rules for every contributor and AI agent](AGENTS.md)
-2. [Project governance and anti-sprawl controls](docs/GOVERNANCE.md)
-3. [Source map and ownership of every major path](docs/SOURCE-MAP.md)
-4. [End-to-end lifecycle and release gates](docs/END-TO-END-LIFECYCLE.md)
-5. [Documentation index](docs/README.md)
-6. [Contribution workflow](CONTRIBUTING.md)
+2. [Accident and Incident Learning domain baseline](docs/18-incident-learning/README.md)
+3. [Domain Charter](docs/18-incident-learning/DOMAIN-CHARTER.md)
+4. [Investigation Process](docs/18-incident-learning/INVESTIGATION-PROCESS.md)
+5. [Project governance and anti-sprawl controls](docs/GOVERNANCE.md)
+6. [Source map and ownership of every major path](docs/SOURCE-MAP.md)
+7. [End-to-End Lifecycle — legacy engineering context](docs/END-TO-END-LIFECYCLE.md)
+8. [Documentation index](docs/README.md)
+9. [Contribution workflow](CONTRIBUTING.md)
 
 ## Architecture: one owner per responsibility
+
+The table below describes the preserved legacy research-to-cinema implementation. The target accident/incident domain architecture is defined in `docs/18-incident-learning/` and is not yet implemented.
 
 | Layer | Canonical home | Responsibility |
 |---|---|---|
@@ -72,7 +87,7 @@ See [End-to-End Lifecycle](docs/END-TO-END-LIFECYCLE.md) for gates, required rec
 
 The Python package has one canonical root: src/haa_d3/. The test suite has one root: tests/. See [Source Map](docs/SOURCE-MAP.md).
 
-## Current implemented slices
+## Preserved legacy implementation slices — not incident-analysis capability
 - Portable Finding and SceneSpec semantic checks.
 - Capability descriptors and deterministic adapter selection.
 - Seeded Kuramoto coupled-oscillator prototype and research-to-scene mapping.
@@ -113,7 +128,7 @@ PYTHONPATH=src python -m haa_d3.cli build-release --nodes 24 --steps 100 --dt 0.
 The bundle then includes H.264/AAC MP4 preview, PCM WAV sonification, MIDI cue, SVG frames, source data and SHA-256 manifest. The WAV is algorithmic data sonification, not a composed soundtrack.
 
 ## Delivery plan
-The compressed execution gates and acceptance criteria are in [Phased Delivery Plan](docs/17-delivery/PHASED-DELIVERY-PLAN.md).
+The current domain roadmap is [HAA-D-3 Accident and Incident Learning Roadmap](docs/18-incident-learning/ROADMAP.md). The earlier [Neural Odyssey phased delivery plan](docs/17-delivery/PHASED-DELIVERY-PLAN.md) is retained as a legacy plan.
 
 ## Creative identity
 The narrative frame has three chapters: **The Genesis / پیدایش**, **The Convergence / همگرایی**, and **The Emergence / ظهور**. Original music references and creative direction remain in the series bible and creative reference map. They are inspiration only; no copyrighted audio is bundled or assumed cleared.

@@ -1,4 +1,6 @@
-# HAA-D-3 Program Operating Model
+# Legacy HAA-D-3 Program Operating Model
+
+> **HISTORICAL:** this operating model describes the previous Neural Odyssey programme. Use [the current incident-learning CONOPS](../18-incident-learning/CONOPS.md) and [domain charter](../18-incident-learning/DOMAIN-CHARTER.md) for current scope.
 
 **Program:** HAA-D-3 — The Neural Odyssey  
 **Baseline:** 0.1.0  

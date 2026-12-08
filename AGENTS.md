@@ -3,14 +3,17 @@
 This is the single source of operating rules for every human, coding agent, research agent and creative-production agent in this repository. Read it before acting.
 
 ## Mission
-HAA-D-3 is one interdisciplinary research-to-cinema system: evidence → formal models → reproducible experiments → validated findings → scene contracts → storytelling → media production. It is not a collection of unrelated demos.
+HAA-D-3 is an accident and incident learning system. Its target lifecycle is occurrence intake → jurisdiction/triage → evidence preservation → fact and timeline development → hazard and causal analysis → reviewed findings → recommendations → corrective actions → effectiveness and lessons learned.
+
+The previous Neural Odyssey research-to-cinema work is preserved as a legacy capability set. It is not the current domain authority and must not be relabelled as incident-analysis functionality.
 
 ## Mandatory startup sequence
 1. Read README.md, docs/README.md, docs/SOURCE-MAP.md and docs/GOVERNANCE.md.
-2. Read docs/END-TO-END-LIFECYCLE.md and docs/00-charter/PROGRAM-OPERATING-MODEL.md.
-3. Inspect the active branch, current tree, relevant source, tests, schemas, ADRs and latest CI.
-4. Write a bounded task brief: owner, objective, non-goals, affected paths, acceptance checks and risks.
-5. Continue existing work; do not create a parallel implementation because a file is unfamiliar.
+2. Read docs/18-incident-learning/README.md, DOMAIN-CHARTER.md, CONOPS.md and INVESTIGATION-PROCESS.md.
+3. Read docs/END-TO-END-LIFECYCLE.md and docs/00-charter/PROGRAM-OPERATING-MODEL.md as legacy engineering context where applicable.
+4. Inspect the active branch, current tree, relevant source, tests, schemas, ADRs and latest CI.
+5. Write a bounded task brief: owner, objective, non-goals, affected paths, acceptance checks and risks.
+6. Continue existing work; do not create a parallel implementation because a file is unfamiliar.
 
 ## Canonical ownership
 - Python runtime: src/haa_d3/ only.
@@ -29,6 +32,22 @@ Preserve user work, provenance, original references and historical handoffs. No 
 
 ## Architecture boundaries
 Core domain modules must not import provider SDKs, cloud services, GUI frameworks, renderer SDKs or OS-specific APIs. Adapters depend on public core contracts; core never depends on adapters. Prefer open formats, CPU-first/offline paths and modular monolith architecture until measured requirements justify services.
+
+## Incident-learning safeguards
+- Preserve evidence and chain-of-custody metadata.
+- Separate OBSERVED, REPORTED, MODEL_OUTPUT, HYPOTHESIS, INTERPRETATION and FINDING.
+- Never infer legal fault or liability.
+- Do not expose protected or personal data without documented authority.
+- Real cases require qualified domain review and jurisdiction-specific legal/regulatory controls.
+- Synthetic examples must be labelled and must never be confused with real occurrence evidence.
+
+## Incident-learning safeguards
+- Preserve evidence and chain-of-custody metadata.
+- Separate OBSERVED, REPORTED, MODEL_OUTPUT, HYPOTHESIS, INTERPRETATION and FINDING.
+- Never infer legal fault or liability.
+- Do not expose protected or personal data without documented authority.
+- Real cases require qualified domain review and jurisdiction-specific legal/regulatory controls.
+- Synthetic examples must be labelled and must never be confused with real occurrence evidence.
 
 ## Evidence discipline
 Evidence classes: OBSERVED, REPRODUCED, MODEL_OUTPUT, HYPOTHESIS, INTERPRETATION, METAPHOR, UNKNOWN. Work statuses: PASS, FAIL, NOT RUN, BLOCKED, DRAFT, IN REVIEW. PASS requires executed evidence at a specific commit. A visual render is not scientific validation; a synthetic graph is not a connectome.

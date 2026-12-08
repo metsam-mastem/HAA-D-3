@@ -1,4 +1,6 @@
-# Three Chapters & Series Bible
+# Legacy Three-Chapter Series Bible — The Neural Odyssey
+
+> **HISTORICAL CREATIVE SCOPE:** retained as a legacy educational/cinematic concept. It is not the current HAA-D-3 accident/incident learning mission.
 **Series:** The Neural Odyssey / اودیسهٔ هوش · **Status:** concept v0.1
 
 ## Premise

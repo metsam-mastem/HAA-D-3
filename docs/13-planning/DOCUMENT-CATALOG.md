@@ -64,8 +64,17 @@ The checker compares this exact list with tracked Markdown paths. A new, moved o
 | `docs/14-platform/PLATFORM-PORTABILITY.md` | Project document |
 | `docs/15-operations/RELEASE-AND-QUALITY.md` | Project document |
 | `docs/16-decisions/ADR-0001-portable-core-adapter-first.md` | Project document |
+| `docs/16-decisions/ADR-0002-incident-learning-domain-realignment.md` | Architecture decision |
 | `docs/16-decisions/README.md` | Project document |
 | `docs/17-delivery/PHASED-DELIVERY-PLAN.md` | Project document |
+| `docs/18-incident-learning/CONOPS.md` | Current domain document |
+| `docs/18-incident-learning/DOMAIN-CHARTER.md` | Current domain document |
+| `docs/18-incident-learning/DOMAIN-MODEL.md` | Current domain document |
+| `docs/18-incident-learning/EVIDENCE-AND-PROVENANCE.md` | Current domain document |
+| `docs/18-incident-learning/INVESTIGATION-PROCESS.md` | Current domain document |
+| `docs/18-incident-learning/LEGACY-CAPABILITY-MIGRATION.md` | Migration plan |
+| `docs/18-incident-learning/README.md` | Navigation index |
+| `docs/18-incident-learning/ROADMAP.md` | Current roadmap |
 | `docs/END-TO-END-LIFECYCLE.md` | Project document |
 | `docs/GOVERNANCE.md` | Project document |
 | `docs/README.md` | Project document |
