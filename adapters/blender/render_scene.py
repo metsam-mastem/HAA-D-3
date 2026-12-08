@@ -17,6 +17,12 @@ from pathlib import Path
 
 import bpy
 
+_ADAPTER_DIR = Path(__file__).resolve().parent
+if str(_ADAPTER_DIR) not in sys.path:
+    sys.path.insert(0, str(_ADAPTER_DIR))
+
+from engine_compat import eevee_engine_for_version
+
 
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -25,18 +31,6 @@ def parse_args():
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--overwrite", action="store_true", help="replace existing HAA-D-3 outputs in the output directory")
     return parser.parse_args(argv)
-
-
-def eevee_engine_for_scene(scene):
-    """Select an Eevee engine actually exposed by this Blender build."""
-    available = set(scene.render.bl_rna.properties["engine"].enum_items.keys())
-    for candidate in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE"):
-        if candidate in available:
-            return candidate
-    raise RuntimeError(
-        "No Eevee engine is available in this Blender build; "
-        f"available engines: {sorted(available)}"
-    )
 
 
 def interpolate(keyframes, timestamp):
@@ -221,7 +215,9 @@ def build_scene(spec, output_dir, *, overwrite=False):
     ]
     render_fps = float(fps)
     render_fps_base = round(render_fps) / render_fps
-    render_engine = eevee_engine_for_scene(scene)
+    engine_property = scene.render.bl_rna.properties["engine"]
+    available_engines = [item.identifier for item in engine_property.enum_items]
+    render_engine = eevee_engine_for_version(bpy.app.version, available_engines)
     render_resolution = (1920, 1080)
     frame_start = 1
     frame_end = max(1, round(float(duration) * render_fps) + 1)
