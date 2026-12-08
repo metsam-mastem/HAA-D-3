@@ -86,7 +86,7 @@ jobs:
     needs: python-core
     if: github.event_name != 'workflow_dispatch' || inputs.scope == 'full'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -95,8 +95,12 @@ jobs:
       - name: Install Blender runtime
         run: |
           sudo apt-get update
-          sudo apt-get install -y blender xvfb xauth libgl1-mesa-dri ffmpeg
+          sudo apt-get install -y --no-install-recommends blender xvfb xauth libgl1-mesa-dri
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
           blender --version
+          ffmpeg -version | head -n 1
       - name: Install HAA-D-3 core
         run: |
           python -m pip install --upgrade "setuptools>=84.1.0"
