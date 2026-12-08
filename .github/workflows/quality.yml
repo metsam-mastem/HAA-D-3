@@ -215,13 +215,15 @@ jobs:
       - name: Install Manim system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential pkg-config libcairo2-dev libpango1.0-dev ffmpeg
+          sudo apt-get install -y build-essential pkg-config libcairo2-dev libpango1.0-dev ffmpeg texlive-latex-extra dvisvgm
       - name: Install HAA-D-3 and Manim Community
         run: |
           python -m pip install --upgrade "setuptools>=84.1.0"
           python -m pip install -e .
           python -m pip install "manim==0.19.0"
           manim --version
+          latex --version
+          dvisvgm --version
       - name: Generate canonical SceneSpec fixture
         run: |
           PYTHONPATH=src python -m haa_d3.cli kuramoto-scene --nodes 8 --steps 10 --dt 0.1 --frame-rate 10 --seed 17 --output /tmp/haa-d3-manim-scene.json
