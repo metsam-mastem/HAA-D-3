@@ -73,6 +73,7 @@
 - [Foundation Handoff](13-planning/HANDOFF-2026-11-08-foundation.md)
 - [VS-02 Handoff](13-planning/HANDOFF-2026-11-08-vs02.md)
 - [Legacy Document Inventory](13-planning/LEGACY-DOCUMENT-INVENTORY.md)
+- [Multi-Agent GitHub Coordination and Rate Safety](13-planning/MULTI-AGENT-GITHUB-COORDINATION-AND-RATE-SAFETY.md)
 
 ## Workspace guides
 - [Adapters](../adapters/README.md) · [Artifacts](../artifacts/README.md) · [Creative](../creative/README.md)

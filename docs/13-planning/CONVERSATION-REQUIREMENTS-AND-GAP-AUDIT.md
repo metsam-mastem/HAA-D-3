@@ -131,3 +131,12 @@ These are risks of omission discovered by reconciling the intent against current
 Use `docs/END-TO-END-LIFECYCLE.md` as the process/gate specification G0–G10. Use this document as the conversation-derived requirement and gap register. Use `docs/13-planning/PROJECT-CONTINUITY-AND-INGESTION-PROTOCOL.md` to ingest each result and `docs/13-planning/DOCUMENT-CATALOG.md` to keep the inventory exact.
 
 The E2E lifecycle is not “complete” merely because this document exists. Completion requires evidence from a real work package traversing the relevant gates, including end-to-end media QC for the production path.
+
+
+## 8. Reconciliation against executable vertical-slice evidence — 2026-12-08
+
+The historical Quality Gate run [42465296924](https://github.com/metsam-mastem/HAA-D-3/actions/runs/42465296924) recorded a software-level E2E proof: simulation → SceneSpec → SVG frames → MIDI cue → ZIP manifest/package, with 31 Python tests and repository/documentation checks passing.
+
+**Status correction:** CR-03 / P3 is **PARTIAL / executable software proof; final media E2E and approval NOT RUN**. The generated artifact was explicitly not a finished episode or scientifically/creatively approved public release.
+
+**Remaining boundary:** Blender integration and human scientific, creative, accessibility, soundtrack and rights acceptance must be evidenced independently. This appendix reconciles status without rewriting historical audit entries.
