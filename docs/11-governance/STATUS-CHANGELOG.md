@@ -175,3 +175,12 @@ Date; version; author; affected paths; reason/request/source; impact; verificati
 - Existing Neural Odyssey research-to-cinema implementation is preserved as legacy; it is not claimed to implement incident investigation.
 - Aviation-specific reference baseline: ICAO Annex 13 and Doc 9756; EASA overview and Regulation (EU) No 996/2010 context. These references are not generalised to other sectors and no compliance claim is made.
 - Runtime incident-analysis capability: NOT RUN / NOT IMPLEMENTED. Domain expert validation and real-case pilot: NOT RUN.
+
+
+## Multi-agent GitHub coordination and API safety — 2026-12-08
+- Added a repository-level coordination policy covering single-writer/path ownership, branch isolation, sparse serial API usage, conservative mutation pacing, rate-limit backoff, optimistic concurrency and secret handling.
+- The policy is an operating baseline, not proof that every sibling repository has adopted it. It does not authorize credential rotation, force-pushes or bypassing GitHub rate limits.
+
+## Reconcile E2E requirement status — 2026-12-08
+- The recorded Quality Gate run [42465296924](https://github.com/metsam-mastem/HAA-D-3/actions/runs/42465296924) is evidence of a software-level vertical slice: simulation, SceneSpec, SVG frames, MIDI cue and ZIP package.
+- CR-03/P3 remains **PARTIAL**: software proof exists; finished media, human scientific/creative/accessibility review and rights clearance remain NOT RUN unless separately evidenced.
