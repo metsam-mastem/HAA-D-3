@@ -222,8 +222,6 @@ jobs:
           python -m pip install -e .
           python -m pip install "manim==0.19.0"
           manim --version
-          latex --version
-          dvisvgm --version
       - name: Generate canonical SceneSpec fixture
         run: |
           PYTHONPATH=src python -m haa_d3.cli kuramoto-scene --nodes 8 --steps 10 --dt 0.1 --frame-rate 10 --seed 17 --output /tmp/haa-d3-manim-scene.json
